@@ -1,32 +1,32 @@
 <br/>
 <p align="center">
- 
+Â 
 <h3 align="center">Attendance System</h3>
 
 <p align="center">
-  A face recognition-based attendance system using Siamese networks with a FastAPI backend and Streamlit frontend deployed on Jetson Nano
-  <br/>
-  <br/>
-  <a href="https://github.com/itsskofficial/Computer-Vision">View Demo</a>
-  .
-  <a href="https://github.com/itsskofficial/Computer-Vision/issues">Report Bug</a>
-  .
-  <a href="https://github.com/itsskofficial/Computer-Vision/issues">Request Feature</a>
- </p>
+Â Â A face recognition-based attendance system using Siamese networks with a FastAPI backend and Streamlit frontend deployed on Jetson Nano
+Â Â <br/>
+Â Â <br/>
+Â Â <a href="https://github.com/itsskofficial/AttendanceSystem">View Demo</a>
+Â Â .
+Â Â <a href="https://github.com/itsskofficial/AttendanceSystem/issues">Report Bug</a>
+Â Â .
+Â Â <a href="https://github.com/itsskofficial/AttendanceSystem/issues">Request Feature</a>
+Â </p>
 
 </p>
 
-![License](https://img.shields.io/github/license/itsskofficial/Computer-Vision)
+![License](https://img.shields.io/github/license/itsskofficial/AttendanceSystem)
 
 ## Table Of Contents
 
 - [About the Project](#about-the-project)
 - [Built With](#built-with)
 - [Getting Started](#getting-started)
-   * [Prerequisites](#prerequisites)
-   * [Installation](#installation)
-    * [FastAPI Backend](#fastapi-backend)
-    * [Streamlit Frontend](#streamlit-frontend)
+  Â * [Prerequisites](#prerequisites)
+  Â * [Installation](#installation)
+  Â Â * [FastAPI Backend](#fastapi-backend)
+  Â Â * [Streamlit Frontend](#streamlit-frontend)
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [License](#license)
@@ -72,7 +72,7 @@ python -m pip install --upgrade pip
 1. **Clone the repo**
 
    ```sh
-   git clone https://github.com/itsskofficial/Computer-Vision.git
+   git clone https://github.com/itsskofficial/AttendanceSystem.git
    ```
 
 2. **Enter into the FastAPI directory**
@@ -124,8 +124,8 @@ Thanks goes to these wonderful people:
 
 <table>
   <tr>
-     <td align="center"><a href="https://github.com/itsskofficial"><img src="https://avatars.githubusercontent.com/u/65887545?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Sarthak Karandikar</b></sub></a><br />💻</td>
-    <td align="center"><a href="https://github.com/abhijeetsuryawanshi12"><img src="https://avatars.githubusercontent.com/u/108229267?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Abhijeet Suryawanshi</b></sub></a><br/> 💻</td>
+     <td align="center"><a href="https://github.com/itsskofficial"><img src="https://avatars.githubusercontent.com/u/65887545?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Sarthak Karandikar</b></sub></a><br />ðŸ’»</td>
+    <td align="center"><a href="https://github.com/abhijeetsuryawanshi12"><img src="https://avatars.githubusercontent.com/u/108229267?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Abhijeet Suryawanshi</b></sub></a><br/> ðŸ’»</td>
    
   </tr>
 </table>
